@@ -1,0 +1,32 @@
+{
+  "method": "hybrid",
+  "frames": 900,
+  "evaluated_frames": 870,
+  "bays": 10,
+  "wall_time_s": 7.43,
+  "pipeline_fps": 121.1,
+  "detector_fps": 129.8,
+  "bay_accuracy": 0.9629,
+  "raw_bay_accuracy_unsmoothed": 0.9716,
+  "precision_occupied": 0.9559,
+  "recall_occupied": 0.9703,
+  "steady_state_bay_accuracy": 0.9789,
+  "steady_state_decisions": 7483,
+  "count_mae": 0.3575,
+  "bay_frame_decisions": 8700,
+  "per_bay_accuracy": {
+    "A1": 0.9862,
+    "A2": 0.9851,
+    "A3": 0.9874,
+    "A4": 0.923,
+    "A5": 0.8287,
+    "B1": 0.9862,
+    "B2": 0.9839,
+    "B3": 0.9816,
+    "B4": 0.9851,
+    "B5": 0.9816
+  },
+  "state_changes_detected": 59,
+  "state_changes_ground_truth": 40,
+  "raw_state_changes_unsmoothed": 102
+}

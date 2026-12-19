@@ -1,0 +1,25 @@
+# Datasets & raw videos (regenerate with tests/generate_mock_video.py)
+data/
+datasets/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.m4v
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

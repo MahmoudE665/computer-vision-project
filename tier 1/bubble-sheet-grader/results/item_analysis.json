@@ -1,0 +1,466 @@
+{
+  "summary": {
+    "title": "CS 101 - Midterm Quiz",
+    "students": 30,
+    "questions": 20,
+    "mean_score": 9.8,
+    "median_score": 11.0,
+    "std_score": 3.75,
+    "min_score": 2,
+    "max_score": 15,
+    "mean_percent": 49.0,
+    "kr20_reliability": 0.797,
+    "mean_facility": 0.494,
+    "sheets_needing_review": 4,
+    "questions_flagged_total": 5,
+    "hardest_questions": [
+      7,
+      19,
+      12
+    ],
+    "easiest_questions": [
+      5,
+      1,
+      15
+    ],
+    "difficulty_breakdown": {
+      "easy": 4,
+      "moderate": 10,
+      "hard": 6
+    },
+    "unreadable_sheets": 0
+  },
+  "items": [
+    {
+      "question": 1,
+      "key": "E",
+      "facility_index": 0.833,
+      "difficulty": "easy",
+      "discrimination_index": 0.125,
+      "point_biserial": 0.02,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 0,
+        "B": 2,
+        "C": 1,
+        "D": 0,
+        "E": 25
+      },
+      "most_popular_distractor": "B",
+      "blank": 2,
+      "flagged_for_review": 0,
+      "notes": [
+        "low discrimination",
+        "non-functioning distractor(s): A, D"
+      ]
+    },
+    {
+      "question": 2,
+      "key": "D",
+      "facility_index": 0.655,
+      "difficulty": "moderate",
+      "discrimination_index": 1.0,
+      "point_biserial": 0.815,
+      "valid_responses": 29,
+      "option_counts": {
+        "A": 1,
+        "B": 6,
+        "C": 2,
+        "D": 19,
+        "E": 1
+      },
+      "most_popular_distractor": "B",
+      "blank": 0,
+      "flagged_for_review": 1,
+      "notes": []
+    },
+    {
+      "question": 3,
+      "key": "D",
+      "facility_index": 0.333,
+      "difficulty": "moderate",
+      "discrimination_index": 0.625,
+      "point_biserial": 0.365,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 5,
+        "B": 4,
+        "C": 9,
+        "D": 10,
+        "E": 2
+      },
+      "most_popular_distractor": "C",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": []
+    },
+    {
+      "question": 4,
+      "key": "E",
+      "facility_index": 0.3,
+      "difficulty": "hard",
+      "discrimination_index": 0.5,
+      "point_biserial": 0.401,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 7,
+        "B": 9,
+        "C": 3,
+        "D": 2,
+        "E": 9
+      },
+      "most_popular_distractor": "B",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": [
+        "very hard"
+      ]
+    },
+    {
+      "question": 5,
+      "key": "C",
+      "facility_index": 0.897,
+      "difficulty": "easy",
+      "discrimination_index": 0.375,
+      "point_biserial": 0.487,
+      "valid_responses": 29,
+      "option_counts": {
+        "A": 1,
+        "B": 1,
+        "C": 26,
+        "D": 1,
+        "E": 0
+      },
+      "most_popular_distractor": "A",
+      "blank": 0,
+      "flagged_for_review": 1,
+      "notes": [
+        "non-functioning distractor(s): E"
+      ]
+    },
+    {
+      "question": 6,
+      "key": "D",
+      "facility_index": 0.767,
+      "difficulty": "moderate",
+      "discrimination_index": 0.5,
+      "point_biserial": 0.546,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 3,
+        "B": 1,
+        "C": 0,
+        "D": 23,
+        "E": 2
+      },
+      "most_popular_distractor": "A",
+      "blank": 1,
+      "flagged_for_review": 0,
+      "notes": [
+        "non-functioning distractor(s): C"
+      ]
+    },
+    {
+      "question": 7,
+      "key": "E",
+      "facility_index": 0.0,
+      "difficulty": "hard",
+      "discrimination_index": 0.0,
+      "point_biserial": null,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 2,
+        "B": 18,
+        "C": 5,
+        "D": 4,
+        "E": 0
+      },
+      "most_popular_distractor": "B",
+      "blank": 1,
+      "flagged_for_review": 0,
+      "notes": [
+        "low discrimination",
+        "very hard"
+      ]
+    },
+    {
+      "question": 8,
+      "key": "B",
+      "facility_index": 0.433,
+      "difficulty": "moderate",
+      "discrimination_index": 0.625,
+      "point_biserial": 0.406,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 4,
+        "B": 13,
+        "C": 3,
+        "D": 1,
+        "E": 8
+      },
+      "most_popular_distractor": "E",
+      "blank": 1,
+      "flagged_for_review": 0,
+      "notes": []
+    },
+    {
+      "question": 9,
+      "key": "A",
+      "facility_index": 0.172,
+      "difficulty": "hard",
+      "discrimination_index": 0.429,
+      "point_biserial": 0.242,
+      "valid_responses": 29,
+      "option_counts": {
+        "A": 5,
+        "B": 5,
+        "C": 9,
+        "D": 9,
+        "E": 1
+      },
+      "most_popular_distractor": "C",
+      "blank": 0,
+      "flagged_for_review": 1,
+      "notes": [
+        "very hard"
+      ]
+    },
+    {
+      "question": 10,
+      "key": "B",
+      "facility_index": 0.667,
+      "difficulty": "moderate",
+      "discrimination_index": 0.75,
+      "point_biserial": 0.58,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 3,
+        "B": 20,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      },
+      "most_popular_distractor": "A",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": []
+    },
+    {
+      "question": 11,
+      "key": "B",
+      "facility_index": 0.5,
+      "difficulty": "moderate",
+      "discrimination_index": 0.625,
+      "point_biserial": 0.368,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 2,
+        "B": 15,
+        "C": 1,
+        "D": 9,
+        "E": 3
+      },
+      "most_popular_distractor": "D",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": []
+    },
+    {
+      "question": 12,
+      "key": "E",
+      "facility_index": 0.1,
+      "difficulty": "hard",
+      "discrimination_index": 0.25,
+      "point_biserial": 0.24,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 17,
+        "E": 3
+      },
+      "most_popular_distractor": "D",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": [
+        "very hard"
+      ]
+    },
+    {
+      "question": 13,
+      "key": "E",
+      "facility_index": 0.767,
+      "difficulty": "moderate",
+      "discrimination_index": 0.5,
+      "point_biserial": 0.451,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 1,
+        "B": 5,
+        "C": 0,
+        "D": 0,
+        "E": 23
+      },
+      "most_popular_distractor": "B",
+      "blank": 1,
+      "flagged_for_review": 0,
+      "notes": [
+        "non-functioning distractor(s): C, D"
+      ]
+    },
+    {
+      "question": 14,
+      "key": "A",
+      "facility_index": 0.172,
+      "difficulty": "hard",
+      "discrimination_index": 0.232,
+      "point_biserial": 0.127,
+      "valid_responses": 29,
+      "option_counts": {
+        "A": 5,
+        "B": 2,
+        "C": 6,
+        "D": 15,
+        "E": 1
+      },
+      "most_popular_distractor": "D",
+      "blank": 0,
+      "flagged_for_review": 1,
+      "notes": [
+        "very hard"
+      ]
+    },
+    {
+      "question": 15,
+      "key": "C",
+      "facility_index": 0.833,
+      "difficulty": "easy",
+      "discrimination_index": 0.5,
+      "point_biserial": 0.527,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 1,
+        "B": 2,
+        "C": 25,
+        "D": 1,
+        "E": 0
+      },
+      "most_popular_distractor": "B",
+      "blank": 1,
+      "flagged_for_review": 0,
+      "notes": [
+        "non-functioning distractor(s): E"
+      ]
+    },
+    {
+      "question": 16,
+      "key": "E",
+      "facility_index": 0.567,
+      "difficulty": "moderate",
+      "discrimination_index": 0.625,
+      "point_biserial": 0.244,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 3,
+        "B": 3,
+        "C": 7,
+        "D": 0,
+        "E": 17
+      },
+      "most_popular_distractor": "C",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": [
+        "non-functioning distractor(s): D"
+      ]
+    },
+    {
+      "question": 17,
+      "key": "A",
+      "facility_index": 0.833,
+      "difficulty": "easy",
+      "discrimination_index": 0.25,
+      "point_biserial": 0.242,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 25,
+        "B": 0,
+        "C": 2,
+        "D": 2,
+        "E": 1
+      },
+      "most_popular_distractor": "C",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": [
+        "non-functioning distractor(s): B"
+      ]
+    },
+    {
+      "question": 18,
+      "key": "D",
+      "facility_index": 0.567,
+      "difficulty": "moderate",
+      "discrimination_index": 0.75,
+      "point_biserial": 0.505,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 8,
+        "D": 17,
+        "E": 4
+      },
+      "most_popular_distractor": "C",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": [
+        "non-functioning distractor(s): B"
+      ]
+    },
+    {
+      "question": 19,
+      "key": "A",
+      "facility_index": 0.033,
+      "difficulty": "hard",
+      "discrimination_index": 0.0,
+      "point_biserial": -0.136,
+      "valid_responses": 30,
+      "option_counts": {
+        "A": 1,
+        "B": 3,
+        "C": 7,
+        "D": 17,
+        "E": 2
+      },
+      "most_popular_distractor": "D",
+      "blank": 0,
+      "flagged_for_review": 0,
+      "notes": [
+        "low discrimination",
+        "very hard"
+      ]
+    },
+    {
+      "question": 20,
+      "key": "C",
+      "facility_index": 0.448,
+      "difficulty": "moderate",
+      "discrimination_index": 0.75,
+      "point_biserial": 0.448,
+      "valid_responses": 29,
+      "option_counts": {
+        "A": 3,
+        "B": 1,
+        "C": 13,
+        "D": 6,
+        "E": 5
+      },
+      "most_popular_distractor": "D",
+      "blank": 1,
+      "flagged_for_review": 1,
+      "notes": []
+    }
+  ]
+}

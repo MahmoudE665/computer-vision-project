@@ -1,0 +1,12 @@
+{
+  "sheets": 30,
+  "sheets_graded": 30,
+  "question_decisions": 600,
+  "decision_accuracy": 1.0,
+  "flag_true_positives": 5,
+  "flag_false_positives": 0,
+  "flag_false_negatives": 0,
+  "flag_precision": 1.0,
+  "flag_recall": 1.0,
+  "exact_score_match_rate": 1.0
+}

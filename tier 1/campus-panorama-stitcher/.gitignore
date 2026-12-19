@@ -1,0 +1,57 @@
+# --- Raw photos & generated input data (regenerate with tests/generate_mock_panoramas.py) ---
+data/
+photos/
+raw/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.heic
+*.HEIC
+*.dng
+*.DNG
+*.cr2
+*.CR2
+*.nef
+*.NEF
+*.arw
+*.ARW
+*.tif
+*.tiff
+
+# --- Large / regenerable outputs: keep only the two README images and the metrics ---
+results/*
+!results/panorama_output.png
+!results/inlier_matches.png
+!results/metrics.json
+!results/metrics_orb.json
+!results/real_panorama.png
+!results/real_inlier_matches.png
+!results/metrics_real.json
+output/
+outputs/
+*.mp4
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

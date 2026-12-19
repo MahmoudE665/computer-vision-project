@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pytest
+      - name: Smoke-test the batch pipeline
+        run: |
+          python tests/generate_mock_doc.py --out mock_docs --count 10 --seed 1
+          python cli.py batch mock_docs -o output/scans.pdf --preview
+          python cli.py evaluate mock_docs
+          python cli.py batch samples/real -o output/real.pdf --preview

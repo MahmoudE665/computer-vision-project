@@ -1,0 +1,6 @@
+# Pinned to the exact versions verified in the build sandbox (Python 3.13). Type-checked with mypy (optional, not required to run).
+opencv-python-headless==5.0.0.93
+numpy==2.5.3
+click==8.5.0
+matplotlib==3.11.2
+pytest==9.1.1

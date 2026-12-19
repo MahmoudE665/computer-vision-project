@@ -1,0 +1,61 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Datasets & generated data (regenerate with tests/generate_mock_doc.py) ---
+data/
+datasets/
+dataset/
+mock_docs/
+photos/
+raw/
+output/
+outputs/
+previews/
+
+# --- Large media ---
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.heic
+*.HEIC
+*.gif
+*.zip
+*.tar.gz
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.webp
+
+# Keep the small, curated result images the README embeds.
+!results/
+!results/*.png
+!results/*.jpg
+!samples/
+!samples/real/
+!samples/real/*.jpg
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

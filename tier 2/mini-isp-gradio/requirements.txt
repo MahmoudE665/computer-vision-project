@@ -1,0 +1,5 @@
+# Runtime dependencies (installed by Hugging Face Spaces). Verified with Python 3.12/3.13.
+gradio==6.34.0
+numpy==2.5.3
+pillow==13.0.0
+scikit-image==0.26.0

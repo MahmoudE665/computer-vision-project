@@ -1,0 +1,11 @@
+# Runtime (versions verified with Python 3.13; the test suite passes on exactly these)
+numpy==2.5.3
+opencv-python-headless==5.0.0.93
+img2pdf==0.6.3
+pillow==13.0.0.post1
+typer==0.20.0
+click==8.5.0
+rich==15.0.0
+
+# Testing
+pytest==9.1.1

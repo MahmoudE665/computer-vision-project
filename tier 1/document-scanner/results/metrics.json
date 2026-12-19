@@ -1,0 +1,465 @@
+{
+  "images": 50,
+  "detection_rate_pct": 98.0,
+  "tolerance_pct_of_diagonal": 2.0,
+  "mean_corner_error_px": 4.96,
+  "median_corner_error_px": 2.88,
+  "mean_corner_error_pct_diag": 0.248,
+  "median_latency_ms": 103.7,
+  "p95_latency_ms": 282.9,
+  "methods": {
+    "hough": 50
+  },
+  "per_image": [
+    {
+      "file": "mock_000.jpg",
+      "kind": "id_card",
+      "mean_err_px": 10.0,
+      "max_err_px": 20.92,
+      "ok": true,
+      "method": "hough",
+      "ms": 76.8
+    },
+    {
+      "file": "mock_001.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 8.4,
+      "max_err_px": 16.03,
+      "ok": true,
+      "method": "hough",
+      "ms": 113.3
+    },
+    {
+      "file": "mock_002.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 1.86,
+      "max_err_px": 3.29,
+      "ok": true,
+      "method": "hough",
+      "ms": 104.5
+    },
+    {
+      "file": "mock_003.jpg",
+      "kind": "id_card",
+      "mean_err_px": 11.87,
+      "max_err_px": 19.24,
+      "ok": true,
+      "method": "hough",
+      "ms": 114.8
+    },
+    {
+      "file": "mock_004.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 4.84,
+      "max_err_px": 6.58,
+      "ok": true,
+      "method": "hough",
+      "ms": 112.6
+    },
+    {
+      "file": "mock_005.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 2.94,
+      "max_err_px": 4.57,
+      "ok": true,
+      "method": "hough",
+      "ms": 109.8
+    },
+    {
+      "file": "mock_006.jpg",
+      "kind": "id_card",
+      "mean_err_px": 3.02,
+      "max_err_px": 4.38,
+      "ok": true,
+      "method": "hough",
+      "ms": 181.9
+    },
+    {
+      "file": "mock_007.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.89,
+      "max_err_px": 4.02,
+      "ok": true,
+      "method": "hough",
+      "ms": 102.9
+    },
+    {
+      "file": "mock_008.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.64,
+      "max_err_px": 3.81,
+      "ok": true,
+      "method": "hough",
+      "ms": 105.9
+    },
+    {
+      "file": "mock_009.jpg",
+      "kind": "id_card",
+      "mean_err_px": 2.72,
+      "max_err_px": 4.01,
+      "ok": true,
+      "method": "hough",
+      "ms": 65.8
+    },
+    {
+      "file": "mock_010.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 24.56,
+      "max_err_px": 49.95,
+      "ok": false,
+      "method": "hough",
+      "ms": 404.6
+    },
+    {
+      "file": "mock_011.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 6.91,
+      "max_err_px": 13.55,
+      "ok": true,
+      "method": "hough",
+      "ms": 71.1
+    },
+    {
+      "file": "mock_012.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 4.19,
+      "max_err_px": 7.96,
+      "ok": true,
+      "method": "hough",
+      "ms": 109.6
+    },
+    {
+      "file": "mock_013.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 3.95,
+      "max_err_px": 5.54,
+      "ok": true,
+      "method": "hough",
+      "ms": 113.6
+    },
+    {
+      "file": "mock_014.jpg",
+      "kind": "id_card",
+      "mean_err_px": 2.7,
+      "max_err_px": 2.95,
+      "ok": true,
+      "method": "hough",
+      "ms": 74.0
+    },
+    {
+      "file": "mock_015.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.51,
+      "max_err_px": 4.06,
+      "ok": true,
+      "method": "hough",
+      "ms": 143.7
+    },
+    {
+      "file": "mock_016.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 4.3,
+      "max_err_px": 6.29,
+      "ok": true,
+      "method": "hough",
+      "ms": 126.4
+    },
+    {
+      "file": "mock_017.jpg",
+      "kind": "id_card",
+      "mean_err_px": 8.06,
+      "max_err_px": 24.16,
+      "ok": true,
+      "method": "hough",
+      "ms": 460.0
+    },
+    {
+      "file": "mock_018.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.72,
+      "max_err_px": 3.75,
+      "ok": true,
+      "method": "hough",
+      "ms": 78.0
+    },
+    {
+      "file": "mock_019.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 15.06,
+      "max_err_px": 22.68,
+      "ok": true,
+      "method": "hough",
+      "ms": 84.4
+    },
+    {
+      "file": "mock_020.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.26,
+      "max_err_px": 2.55,
+      "ok": true,
+      "method": "hough",
+      "ms": 287.2
+    },
+    {
+      "file": "mock_021.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.33,
+      "max_err_px": 3.03,
+      "ok": true,
+      "method": "hough",
+      "ms": 108.4
+    },
+    {
+      "file": "mock_022.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 2.6,
+      "max_err_px": 4.55,
+      "ok": true,
+      "method": "hough",
+      "ms": 75.6
+    },
+    {
+      "file": "mock_023.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 3.52,
+      "max_err_px": 4.6,
+      "ok": true,
+      "method": "hough",
+      "ms": 76.5
+    },
+    {
+      "file": "mock_024.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.78,
+      "max_err_px": 4.31,
+      "ok": true,
+      "method": "hough",
+      "ms": 102.4
+    },
+    {
+      "file": "mock_025.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 1.78,
+      "max_err_px": 2.45,
+      "ok": true,
+      "method": "hough",
+      "ms": 113.4
+    },
+    {
+      "file": "mock_026.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 3.35,
+      "max_err_px": 4.02,
+      "ok": true,
+      "method": "hough",
+      "ms": 102.1
+    },
+    {
+      "file": "mock_027.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 4.44,
+      "max_err_px": 5.66,
+      "ok": true,
+      "method": "hough",
+      "ms": 87.7
+    },
+    {
+      "file": "mock_028.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 19.79,
+      "max_err_px": 36.14,
+      "ok": true,
+      "method": "hough",
+      "ms": 250.0
+    },
+    {
+      "file": "mock_029.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.54,
+      "max_err_px": 3.71,
+      "ok": true,
+      "method": "hough",
+      "ms": 75.1
+    },
+    {
+      "file": "mock_030.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 3.82,
+      "max_err_px": 4.74,
+      "ok": true,
+      "method": "hough",
+      "ms": 73.4
+    },
+    {
+      "file": "mock_031.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 1.78,
+      "max_err_px": 2.32,
+      "ok": true,
+      "method": "hough",
+      "ms": 99.7
+    },
+    {
+      "file": "mock_032.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 3.93,
+      "max_err_px": 6.25,
+      "ok": true,
+      "method": "hough",
+      "ms": 148.9
+    },
+    {
+      "file": "mock_033.jpg",
+      "kind": "id_card",
+      "mean_err_px": 2.77,
+      "max_err_px": 4.31,
+      "ok": true,
+      "method": "hough",
+      "ms": 277.7
+    },
+    {
+      "file": "mock_034.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 3.05,
+      "max_err_px": 3.45,
+      "ok": true,
+      "method": "hough",
+      "ms": 72.0
+    },
+    {
+      "file": "mock_035.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 2.87,
+      "max_err_px": 3.63,
+      "ok": true,
+      "method": "hough",
+      "ms": 77.9
+    },
+    {
+      "file": "mock_036.jpg",
+      "kind": "id_card",
+      "mean_err_px": 2.41,
+      "max_err_px": 4.71,
+      "ok": true,
+      "method": "hough",
+      "ms": 84.1
+    },
+    {
+      "file": "mock_037.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 3.01,
+      "max_err_px": 3.67,
+      "ok": true,
+      "method": "hough",
+      "ms": 116.5
+    },
+    {
+      "file": "mock_038.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 1.7,
+      "max_err_px": 2.96,
+      "ok": true,
+      "method": "hough",
+      "ms": 121.5
+    },
+    {
+      "file": "mock_039.jpg",
+      "kind": "id_card",
+      "mean_err_px": 1.93,
+      "max_err_px": 2.51,
+      "ok": true,
+      "method": "hough",
+      "ms": 107.9
+    },
+    {
+      "file": "mock_040.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.53,
+      "max_err_px": 3.12,
+      "ok": true,
+      "method": "hough",
+      "ms": 70.2
+    },
+    {
+      "file": "mock_041.jpg",
+      "kind": "id_card",
+      "mean_err_px": 2.54,
+      "max_err_px": 2.91,
+      "ok": true,
+      "method": "hough",
+      "ms": 82.8
+    },
+    {
+      "file": "mock_042.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.41,
+      "max_err_px": 4.57,
+      "ok": true,
+      "method": "hough",
+      "ms": 111.8
+    },
+    {
+      "file": "mock_043.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 2.16,
+      "max_err_px": 3.29,
+      "ok": true,
+      "method": "hough",
+      "ms": 101.8
+    },
+    {
+      "file": "mock_044.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.03,
+      "max_err_px": 3.88,
+      "ok": true,
+      "method": "hough",
+      "ms": 116.9
+    },
+    {
+      "file": "mock_045.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 4.46,
+      "max_err_px": 9.11,
+      "ok": true,
+      "method": "hough",
+      "ms": 140.4
+    },
+    {
+      "file": "mock_046.jpg",
+      "kind": "id_card",
+      "mean_err_px": 15.03,
+      "max_err_px": 24.41,
+      "ok": true,
+      "method": "hough",
+      "ms": 73.4
+    },
+    {
+      "file": "mock_047.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 12.68,
+      "max_err_px": 17.72,
+      "ok": true,
+      "method": "hough",
+      "ms": 97.5
+    },
+    {
+      "file": "mock_048.jpg",
+      "kind": "a4_letter",
+      "mean_err_px": 2.77,
+      "max_err_px": 2.93,
+      "ok": true,
+      "method": "hough",
+      "ms": 99.2
+    },
+    {
+      "file": "mock_049.jpg",
+      "kind": "letter_form",
+      "mean_err_px": 2.68,
+      "max_err_px": 4.68,
+      "ok": true,
+      "method": "hough",
+      "ms": 91.4
+    }
+  ]
+}

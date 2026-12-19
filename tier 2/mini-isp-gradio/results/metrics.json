@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "machine": "x86_64",
+    "processor_count": 2
+  },
+  "quality": {
+    "chart_daylight": {
+      "bilinear, WB after demosaic": {
+        "psnr_db": 26.67,
+        "ssim": 0.8728
+      },
+      "malvar, WB after demosaic (default)": {
+        "psnr_db": 26.77,
+        "ssim": 0.8921
+      },
+      "bilinear, WB on mosaic": {
+        "psnr_db": 26.67,
+        "ssim": 0.8728
+      },
+      "malvar, WB on mosaic": {
+        "psnr_db": 30.31,
+        "ssim": 0.9194
+      }
+    },
+    "chart_tungsten": {
+      "bilinear, WB after demosaic": {
+        "psnr_db": 26.65,
+        "ssim": 0.8692
+      },
+      "malvar, WB after demosaic (default)": {
+        "psnr_db": 24.95,
+        "ssim": 0.8711
+      },
+      "bilinear, WB on mosaic": {
+        "psnr_db": 26.65,
+        "ssim": 0.8692
+      },
+      "malvar, WB on mosaic": {
+        "psnr_db": 30.26,
+        "ssim": 0.9152
+      }
+    }
+  },
+  "resolution": "640x480",
+  "timing_ms_median": {
+    "black_level": 0.24,
+    "demosaic": 10.67,
+    "white_balance": 1.94,
+    "color_matrix": 1.15,
+    "gamma": 4.09,
+    "total": 18.07
+  },
+  "timing_repeats": 30
+}

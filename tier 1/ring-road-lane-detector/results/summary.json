@@ -1,0 +1,44 @@
+{
+  "config": {
+    "ema_alpha": 0.25,
+    "canny_low": 50,
+    "canny_high": 150,
+    "departure_threshold": 0.15
+  },
+  "summaries": {
+    "day": {
+      "frames": 300,
+      "left_rate": 1.0,
+      "right_rate": 1.0,
+      "both_rate": 1.0,
+      "locked_rate": 1.0,
+      "center_jitter_px": 2.058244111406803,
+      "raw_center_jitter_px": 3.825151463927833,
+      "left_jitter_px": 2.1642261076605425,
+      "right_jitter_px": 2.1245068118443804,
+      "warning_rate": 0.31333333333333335,
+      "vehicle_rate": 0.3466666666666667,
+      "fps": 247.1080439051499,
+      "center_mae_px": 7.2746606850342745,
+      "vehicle_recall": 0.9026548672566371,
+      "vehicle_false_rate": 0.0106951871657754
+    },
+    "night": {
+      "frames": 300,
+      "left_rate": 0.5633333333333334,
+      "right_rate": 0.5933333333333334,
+      "both_rate": 0.55,
+      "locked_rate": 1.0,
+      "center_jitter_px": 1.9305606907626949,
+      "raw_center_jitter_px": 3.0073216260032765,
+      "left_jitter_px": 1.949530404428456,
+      "right_jitter_px": 1.9364764217409292,
+      "warning_rate": 0.31666666666666665,
+      "vehicle_rate": 0.0,
+      "fps": 276.44432935709597,
+      "center_mae_px": 11.004821679703591,
+      "vehicle_recall": 0.0,
+      "vehicle_false_rate": 0.0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+# --- Raw image brackets & generated input data -------------------------
+data/
+brackets/
+raw/
+*.CR2
+*.CR3
+*.NEF
+*.ARW
+*.DNG
+*.RAF
+*.ORF
+*.RW2
+*.PEF
+*.SRW
+
+# --- Large outputs ----------------------------------------------------
+*.hdr
+*.exr
+*.npy
+*.npz
+*.tif
+*.tiff
+outputs/
+results/**/fused.png
+results/**/ghost_mask.png
+# keep the small report figures + metrics referenced by README.md
+!results/hdr_comparison.png
+!results/hdr_comparison_no_deghost.png
+!results/deghost/deghost_comparison.png
+!results/**/metrics.json
+
+# --- Python ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+
+# --- Notebooks & editors ----------------------------------------------
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

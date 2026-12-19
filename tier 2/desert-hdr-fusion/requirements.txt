@@ -1,0 +1,8 @@
+# Runtime
+numpy==2.5.3
+opencv-python-headless==5.0.0.93
+click==8.5.0
+Pillow==13.0.0.post1
+
+# Tests
+pytest==9.1.1

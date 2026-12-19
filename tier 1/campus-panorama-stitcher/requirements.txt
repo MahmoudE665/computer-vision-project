@@ -1,0 +1,5 @@
+# Pinned versions verified with Python 3.13 (see README "Built with").
+# AKAZE lives in the contrib build's xfeatures2d module since OpenCV 5.
+opencv-contrib-python-headless==5.0.0.93
+numpy==2.5.3
+pytest==9.1.1

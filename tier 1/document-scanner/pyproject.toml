@@ -1,0 +1,12 @@
+[project]
+name = "document-scanner"
+version = "1.0.0"
+description = "Automatic document & ID scanner: Hough-line corner detection, homography rectification, adaptive thresholding, batch PDF export."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]

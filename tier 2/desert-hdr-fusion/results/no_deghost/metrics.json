@@ -1,0 +1,81 @@
+{
+  "frames": [
+    "exp_0.png",
+    "exp_1.png",
+    "exp_2.png",
+    "exp_3.png",
+    "exp_4.png"
+  ],
+  "exposure_times_s": [
+    6.25e-05,
+    0.0005,
+    0.004,
+    0.03333333333333333,
+    0.25
+  ],
+  "resolution": [
+    960,
+    640
+  ],
+  "tonemap": "reinhard + local base compression",
+  "deghost": false,
+  "clipped": {
+    "middle": {
+      "highlight": 0.3685693359375,
+      "shadow": 0.0035872395833333333,
+      "total": 0.37215657552083337
+    },
+    "fused": {
+      "highlight": 0.002216796875,
+      "shadow": 0.0,
+      "total": 0.002216796875
+    }
+  },
+  "clipped_reduction_pct": {
+    "highlight": 99.39854006862474,
+    "shadow": 100.0,
+    "total": 99.40433757702719
+  },
+  "dynamic_range_stops": {
+    "middle_usable": 14.380024294140437,
+    "hdr": 18.473966013036836
+  },
+  "tonal_levels_in_clipped_regions": {
+    "highlight_region": {
+      "middle": 25,
+      "fused": 103
+    },
+    "shadow_region": {
+      "middle": 15,
+      "fused": 24
+    }
+  },
+  "detail_mean_abs_laplacian": {
+    "highlight_region": {
+      "middle": 0.34225356578826904,
+      "fused": 4.521186351776123
+    },
+    "shadow_region": {
+      "middle": 25.476715087890625,
+      "fused": 21.596067428588867
+    }
+  },
+  "timings": {
+    "load_s": 0.04490591600006155,
+    "merge_s": 0.1892388439999877,
+    "tonemap_s": 0.05710544999999456,
+    "pipeline_s": 0.2912627780000321,
+    "megapixels": 0.6144,
+    "total_with_figures_s": 0.46742152500007705
+  },
+  "ground_truth": {
+    "log2_rmse_all": 0.11877188831567764,
+    "within_half_stop_pct_middle": 67.94352213541667,
+    "within_half_stop_pct_hdr": 99.79671223958333,
+    "highlights_within_half_stop_pct_middle": 21.396754458067342,
+    "highlights_within_half_stop_pct_hdr": 99.99950780377121,
+    "shadows_within_half_stop_pct_middle": 14.041656915516032,
+    "shadows_within_half_stop_pct_hdr": 96.11514158670722,
+    "log2_rmse_motion": 1.1900650262832642
+  }
+}

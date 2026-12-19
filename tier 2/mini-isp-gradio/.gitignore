@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Large RAW / sensor dumps (keep the small bundled samples) ---
+*.dng
+*.DNG
+*.cr2
+*.CR2
+*.cr3
+*.CR3
+*.nef
+*.NEF
+*.arw
+*.ARW
+*.orf
+*.rw2
+*.raf
+*.raw
+*.RAW
+*.npz
+*.npy
+!samples/*.npy
+data/
+raw/
+
+# --- Gradio / Spaces runtime ---
+.gradio/
+flagged/
+gradio_cached_examples/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

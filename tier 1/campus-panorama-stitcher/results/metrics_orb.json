@@ -1,0 +1,66 @@
+{
+  "config": {
+    "features": "orb",
+    "max_features": 4000,
+    "ratio": 0.75,
+    "ransac_threshold": 4.0,
+    "min_inliers": 20,
+    "blend": "multiband",
+    "bands": 5,
+    "gain_compensation": true,
+    "work_megapixels": 0.6
+  },
+  "detected_order": [
+    "campus_view_a",
+    "campus_view_c",
+    "campus_view_b",
+    "campus_view_d"
+  ],
+  "reference_image": "campus_view_c",
+  "panorama_resolution": {
+    "width": 2264,
+    "height": 652
+  },
+  "keypoints_per_image": {
+    "campus_view_a": 4000,
+    "campus_view_b": 4000,
+    "campus_view_c": 4000,
+    "campus_view_d": 4000
+  },
+  "adjacent_pairs": [
+    {
+      "src": "campus_view_a",
+      "dst": "campus_view_c",
+      "matches": 750,
+      "inliers": 559,
+      "inlier_ratio": 0.7453
+    },
+    {
+      "src": "campus_view_c",
+      "dst": "campus_view_b",
+      "matches": 429,
+      "inliers": 240,
+      "inlier_ratio": 0.5594
+    },
+    {
+      "src": "campus_view_b",
+      "dst": "campus_view_d",
+      "matches": 719,
+      "inliers": 544,
+      "inlier_ratio": 0.7566
+    }
+  ],
+  "mean_inlier_ratio": 0.6871,
+  "gains": {
+    "campus_view_c": 0.9798,
+    "campus_view_a": 0.9877,
+    "campus_view_b": 1.0081,
+    "campus_view_d": 1.0309
+  },
+  "timings_s": {
+    "features": 0.057,
+    "matching_and_ordering": 0.474,
+    "warping": 0.057,
+    "blending": 0.522
+  }
+}

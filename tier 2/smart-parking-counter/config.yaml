@@ -1,0 +1,38 @@
+# Smart Parking Occupancy Counter - run configuration
+# All paths are relative to the repository root.
+
+input:
+  video: data/mock_parking.mp4          # file path, or a camera index such as 0
+  bays: config/bays.json                # polygon ROIs (run `python run_monitor.py --calibrate` to draw them)
+  ground_truth: data/mock_ground_truth.csv   # optional; enables accuracy metrics (set to null for real footage)
+  max_frames: null                      # stop early (null = whole video)
+
+detector:
+  method: hybrid            # hybrid | mog2 | edge
+  warmup_frames: 30         # frames to learn the empty-lot background + edge baselines
+  mog2_history: 500
+  mog2_var_threshold: 25.0
+  mog2_shadow_threshold: 0.5   # MOG2 tau: darker-but-similar pixels above tau*bg are "shadow"
+  learning_rate: 0.005     # selective: occupied bays are masked out, so parked cars never fade into the background
+  blur_ksize: 5
+  canny_low: 50
+  canny_high: 150
+  fg_threshold: 0.3         # MOG2 foreground fraction that alone means "occupied"
+  edge_threshold: 0.02      # edge-density increase (vs empty-bay baseline) that alone means "occupied"
+  fg_weight: 0.5            # hybrid weight of the MOG2 cue (edge cue gets 1 - fg_weight)
+  erode_px: 4               # shrink bay masks to ignore painted lines
+  smoothing_window: 7       # sliding-window majority vote length (frames, ~0.5 s at 15 FPS)
+  baseline_adapt: 0.01
+
+logging:
+  csv: logs/occupancy.csv
+  sqlite: logs/occupancy.db
+  log_every_n_frames: 1
+
+output:
+  results_dir: results
+  snapshot_time_s: 31.0           # timestamp of the annotated frame saved as results/occupancy_frame.png
+  annotated_video: null           # e.g. results/annotated.mp4 (ignored by git)
+  chart: results/occupancy_chart.png
+  metrics: results/metrics.json
+  show_window: false              # live preview (needs a GUI build of OpenCV)

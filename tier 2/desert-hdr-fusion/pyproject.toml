@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desert-hdr-fusion"
+version = "1.0.0"
+description = "Multi-exposure HDR fusion for harsh desert lighting"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "opencv-python-headless", "click", "Pillow"]
+
+[project.scripts]
+desert-hdr = "cli:cli"
+
+[tool.setuptools]
+packages = ["hdr"]
+py-modules = ["cli"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-q"
