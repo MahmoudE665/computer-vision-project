@@ -1,0 +1,54 @@
+{
+  "synthetic": true,
+  "class_names": [
+    "Mock___healthy",
+    "Mock___leaf_spot"
+  ],
+  "split_sizes": {
+    "train": 280,
+    "val": 60,
+    "test": 60
+  },
+  "seed": 42,
+  "knn_k": 9,
+  "cnn_epochs": 1,
+  "cnn_pretrained": false,
+  "cnn_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7561494026865277,
+      "val_macro_f1": 0.8141368628555337
+    }
+  ],
+  "results": {
+    "kNN baseline": {
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8333333333333334,
+      "confusion_matrix": [
+        [
+          25,
+          5
+        ],
+        [
+          5,
+          25
+        ]
+      ]
+    },
+    "EfficientNet-B0 (random init)": {
+      "accuracy": 0.8166666666666667,
+      "macro_f1": 0.8153846153846154,
+      "confusion_matrix": [
+        [
+          22,
+          8
+        ],
+        [
+          3,
+          27
+        ]
+      ]
+    }
+  },
+  "accuracy_delta": -0.01666666666666672
+}

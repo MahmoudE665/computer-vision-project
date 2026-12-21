@@ -1,0 +1,41 @@
+{
+  "frames": 647,
+  "resolution": [
+    640,
+    480
+  ],
+  "video_fps": 30.0,
+  "processing_fps": 96.7,
+  "total_count": 32,
+  "counts": {
+    "motorcycle": 8,
+    "bus": 8,
+    "car": 8,
+    "truck": 8
+  },
+  "by_direction": {
+    "backward": 16,
+    "forward": 16
+  },
+  "speed_kmh": {
+    "min": 31.103999999999953,
+    "median": 36.29339915651353,
+    "max": 55.32299341141979
+  },
+  "evaluation": {
+    "true_vehicles": 32,
+    "true_counts": {
+      "bus": 8,
+      "motorcycle": 8,
+      "truck": 8,
+      "car": 8
+    },
+    "matched": 32,
+    "missed": 0,
+    "false_counts": 0,
+    "correct_class": 32,
+    "speeds_scored": 32,
+    "speed_mae_kmh": 0.6355410431374477,
+    "speed_max_error_kmh": 0.7853707303689781
+  }
+}
