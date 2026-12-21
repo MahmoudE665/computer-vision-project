@@ -1,0 +1,31 @@
+{
+  "detected_abnormal_images": 52,
+  "peak_on_lesion": 38,
+  "hit_rate": 0.7307692307692307,
+  "random_pixel_hit_rate": 0.022926917442908652,
+  "by_grade": {
+    "1": {
+      "detected": 16,
+      "peak_on_lesion": 12,
+      "weak_maps": 0
+    },
+    "2": {
+      "detected": 18,
+      "peak_on_lesion": 16,
+      "weak_maps": 3
+    },
+    "3": {
+      "detected": 11,
+      "peak_on_lesion": 6,
+      "weak_maps": 10
+    },
+    "4": {
+      "detected": 7,
+      "peak_on_lesion": 4,
+      "weak_maps": 7
+    }
+  },
+  "weak_drop_threshold": 1.0,
+  "patch": 20,
+  "stride": 5
+}
