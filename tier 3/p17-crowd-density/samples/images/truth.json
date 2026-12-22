@@ -1,0 +1,32 @@
+{
+ "test_027_marble": {
+  "annotated_heads": 17,
+  "camera_height_m": 12.9,
+  "tilt_deg": 45.7
+ },
+ "test_094_marble": {
+  "annotated_heads": 46,
+  "camera_height_m": 7.2,
+  "tilt_deg": 54.7
+ },
+ "test_049_asphalt": {
+  "annotated_heads": 144,
+  "camera_height_m": 16.5,
+  "tilt_deg": 35.1
+ },
+ "test_099_asphalt": {
+  "annotated_heads": 387,
+  "camera_height_m": 8.3,
+  "tilt_deg": 41.7
+ },
+ "test_042_asphalt": {
+  "annotated_heads": 1876,
+  "camera_height_m": 10.5,
+  "tilt_deg": 46.2
+ },
+ "shift_014_pavers": {
+  "annotated_heads": 297,
+  "camera_height_m": 20.1,
+  "tilt_deg": 67.5
+ }
+}
