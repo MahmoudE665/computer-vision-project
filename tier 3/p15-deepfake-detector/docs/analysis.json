@@ -1,0 +1,151 @@
+{
+ "metrics": {
+  "frame_auc": 0.9908680555555556,
+  "frame_acc": 0.8475,
+  "frame_balanced_acc": 0.903125,
+  "frame_auc_deepfakes": 1.0,
+  "frame_auc_face2face": 0.9846874999999999,
+  "frame_auc_faceswap": 0.9950694444444445,
+  "frame_auc_neuraltextures": 0.9837152777777778,
+  "video_auc_mean": 0.9991319444444444,
+  "video_acc_mean": 0.8916666666666667,
+  "video_auc_deepfakes": 1.0,
+  "video_acc_deepfakes": 1.0,
+  "video_auc_face2face": 0.998263888888889,
+  "video_acc_face2face": 0.9166666666666666,
+  "video_auc_faceswap": 1.0,
+  "video_acc_faceswap": 0.9583333333333334,
+  "video_auc_neuraltextures": 0.998263888888889,
+  "video_acc_neuraltextures": 0.8541666666666666,
+  "video_auc_median": 0.9991319444444444,
+  "video_acc_median": 0.875,
+  "video_auc_vote": 0.9941406250000001,
+  "video_acc_vote": 0.8416666666666667
+ },
+ "aggregation": {
+  "mean|1": {
+   "auc": 0.9907335069444443,
+   "acc": 0.8512500000000001
+  },
+  "mean|2": {
+   "auc": 0.9956814236111112,
+   "acc": 0.8666666666666666
+  },
+  "mean|4": {
+   "auc": 0.9981770833333334,
+   "acc": 0.8770833333333332
+  },
+  "mean|6": {
+   "auc": 0.9989800347222222,
+   "acc": 0.8745833333333334
+  },
+  "mean|10": {
+   "auc": 0.9991319444444444,
+   "acc": 0.8916666666666667
+  },
+  "median|1": {
+   "auc": 0.9907335069444443,
+   "acc": 0.8512500000000001
+  },
+  "median|2": {
+   "auc": 0.9956814236111112,
+   "acc": 0.8666666666666666
+  },
+  "median|4": {
+   "auc": 0.9982855902777776,
+   "acc": 0.8733333333333334
+  },
+  "median|6": {
+   "auc": 0.9990017361111111,
+   "acc": 0.8741666666666668
+  },
+  "median|10": {
+   "auc": 0.9991319444444444,
+   "acc": 0.875
+  },
+  "vote|1": {
+   "auc": 0.90625,
+   "acc": 0.8512500000000001
+  },
+  "vote|2": {
+   "auc": 0.9496744791666666,
+   "acc": 0.7820833333333332
+  },
+  "vote|4": {
+   "auc": 0.9818142361111113,
+   "acc": 0.8170833333333333
+  },
+  "vote|6": {
+   "auc": 0.9890299479166667,
+   "acc": 0.835
+  },
+  "vote|10": {
+   "auc": 0.9941406250000001,
+   "acc": 0.8416666666666667
+  }
+ },
+ "pointing_game": {
+  "deepfakes": {
+   "grad_cam": {
+    "n": 40,
+    "hit_rate": 0.725,
+    "chance": 0.3860687255859375
+   },
+   "occlusion": {
+    "n": 40,
+    "hit_rate": 0.8,
+    "chance": 0.3860687255859375
+   }
+  },
+  "faceswap": {
+   "grad_cam": {
+    "n": 40,
+    "hit_rate": 0.625,
+    "chance": 0.37816162109375
+   },
+   "occlusion": {
+    "n": 40,
+    "hit_rate": 0.325,
+    "chance": 0.37816162109375
+   }
+  },
+  "face2face": {
+   "grad_cam": {
+    "n": 40,
+    "hit_rate": 0.7,
+    "chance": 0.0830078125
+   },
+   "occlusion": {
+    "n": 40,
+    "hit_rate": 0.975,
+    "chance": 0.0830078125
+   }
+  },
+  "neuraltextures": {
+   "grad_cam": {
+    "n": 40,
+    "hit_rate": 0.575,
+    "chance": 0.0854522705078125
+   },
+   "occlusion": {
+    "n": 40,
+    "hit_rate": 0.95,
+    "chance": 0.0854522705078125
+   }
+  }
+ },
+ "threshold": {
+  "value": 0.3134641945362091,
+  "val_balanced_acc": 0.9947916666666667,
+  "test_acc_at_0.5": 0.8916666666666667,
+  "test_acc_at_threshold": 0.9666666666666667,
+  "test_balanced_acc_at_threshold": 0.9791666666666667,
+  "test_real_called_real": 1.0,
+  "test_fake_caught_by_method": {
+   "deepfakes": 1.0,
+   "faceswap": 1.0,
+   "face2face": 0.9166666666666666,
+   "neuraltextures": 0.9166666666666666
+  }
+ }
+}
